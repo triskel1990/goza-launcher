@@ -8,14 +8,17 @@ Goza Launcher regroupe tous les jeux de ton PC dans une seule bibliothèque, ave
 
 ## Ce qu'il fait
 
-- **Trouve tes jeux tout seul** : Steam, Epic, GOG, Ubisoft, les dossiers `Games` / `Jeux` de chaque disque, les jeux Switch 2 natifs (PitStop) et les jeux Xbox lancés par darner (comme GTA VI).
+- **Trouve tes jeux tout seul** : Steam, Epic, GOG, Ubisoft, PC Game Pass, EA app, Battle.net, les dossiers `Games` / `Jeux` de chaque disque, les jeux Switch 2 natifs (PitStop) et les jeux Xbox lancés par darner (comme GTA VI).
 - **Analyser mon PC** : cherche sur tous les disques les jeux que tu as mais pas encore installés (repacks avec `setup.exe` + fichiers `.bin`, images `.iso`). Ils apparaissent dans le filtre « À installer » avec un bouton **INSTALLER**.
 - **Jaquettes et musique** : chaque jeu a sa jaquette ; les jeux Switch 2 jouent leur propre musique, les autres la musique Goza. Le bouton haut-parleur coupe le son.
 - **Personnaliser** : nom, jaquette, programme à lancer, musique, ou cacher un jeu (clic droit sur un jeu ou bouton crayon).
 - **Réglages** des jeux Switch 2 et Xbox (résolution, DLSS/FSR, génération d'images, limite de FPS) directement depuis le launcher, toujours en plein écran.
 - **Mode 100 FPS** : ajoute FSR 3 Frame Generation (OptiScaler) aux jeux compatibles. Après chaque partie, le launcher vérifie tout seul que la frame gen a vraiment tourné et affiche « ✓ Boost actif », ou la seule chose à régler dans le jeu (en général : choisir DLSS dans ses options graphiques). Les fichiers d'origine sont sauvegardés, le bouton **Restaurer** remet tout comme avant.
 - **Jeux avec anti-triche** (Battlefield 6, GTA V…) : jamais modifiés, même en solo. Battlefield 6 a déjà sa propre frame gen FSR, à activer dans ses options.
-- **Frame gen Lossless** : pour les jeux sans upscaler (Forza Horizon 5, End of Abyss…), le launcher démarre Lossless Scaling avec le jeu. Il faut l'avoir acheté sur Steam (trouvé tout seul) ou indiquer son dossier. Jeu en fenêtré sans bordure, puis Ctrl+Alt+S en jeu.
+- **Frame gen Lossless** : le launcher démarre Lossless Scaling avec le jeu et crée son profil (LSFG 3 x2, démarrage tout seul 5 s après l'ouverture du jeu). Activé d'office sur les jeux sans upscaler (Forza Horizon 5, End of Abyss…), en option sur tous les autres (Switch 2, GTA VI, Battlefield 6…). Il faut l'avoir acheté sur Steam (trouvé tout seul) ou indiquer son dossier. Jeu en fenêtré sans bordure ; Ctrl+Alt+S l'arrête ou la relance.
+- **Profils de qualité** : Performance / Équilibré / Beauté en un clic. Règle Lossless (flux de mouvement 50 / 75 / 100 %) et, pour les jeux Switch 2 et Xbox, le niveau DLSS/FSR de « Réglages ». Les options graphiques des jeux PC se règlent toujours dans le jeu.
+- **Temps de jeu** : heures jouées et dernière partie sous chaque jaquette (« 12 h · hier »).
+- **Mode manette** : manette Xbox (ou toute manette vue comme une manette Xbox) : croix ou stick pour se déplacer, A pour jouer, B pour fermer une fenêtre, LB/RB pour changer de filtre, Start pour lancer le jeu sélectionné.
 - **Mises à jour automatiques** : quand une nouvelle version sort, un bouton **Mise à jour** apparaît en haut ; un clic et le launcher se met à jour et se rouvre.
 
 ## Installer
@@ -33,6 +36,12 @@ Rien à faire : au démarrage, Goza Launcher regarde s'il existe une nouvelle ve
 ## Nouveautés
 
 <!-- NOUVEAUTES: les versions s'ajoutent ici automatiquement (publier-mise-a-jour.ps1), la plus récente en haut. -->
+
+### 1.0.2 — 2026-12-04
+- Temps de jeu : heures jouées et dernière partie sous chaque jaquette
+- Mode manette : naviguer et lancer un jeu à la manette Xbox (A jouer, B fermer, LB/RB filtres)
+- Profils de qualité Performance / Équilibré / Beauté (Lossless + DLSS/FSR des jeux Switch 2 et Xbox)
+- Nouvelles boutiques détectées : PC Game Pass, EA app, Battle.net
 
 ### 1.0.1 — 2026-12-04
 - Lossless Scaling intégré : frame gen x2 automatique sur les jeux sans upscaler, en option sur tous les autres (Switch 2, GTA VI darner, Battlefield 6...) - à acheter sur Steam
