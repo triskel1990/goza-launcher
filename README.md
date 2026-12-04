@@ -18,7 +18,7 @@ Goza Launcher regroupe tous les jeux de ton PC dans une seule bibliothèque, ave
 - **Frame gen Lossless** : le launcher démarre Lossless Scaling avec le jeu et crée son profil (LSFG 3 x2, démarrage tout seul 5 s après l'ouverture du jeu). Activé d'office sur les jeux sans upscaler (Forza Horizon 5, End of Abyss…), en option sur tous les autres (Switch 2, GTA VI, Battlefield 6…). Il faut l'avoir acheté sur Steam (trouvé tout seul) ou indiquer son dossier. Jeu en fenêtré sans bordure ; Ctrl+Alt+S l'arrête ou la relance.
 - **Profils de qualité** : Performance / Équilibré / Beauté en un clic. Règle Lossless (flux de mouvement 50 / 75 / 100 %) et, pour les jeux Switch 2 et Xbox, le niveau DLSS/FSR de « Réglages ». Les options graphiques des jeux PC se règlent toujours dans le jeu.
 - **Temps de jeu** : heures jouées et dernière partie sous chaque jaquette (« 12 h · hier »).
-- **Mode manette** : manette Xbox (ou toute manette vue comme une manette Xbox) : croix ou stick pour se déplacer, A pour jouer, B pour fermer une fenêtre, LB/RB pour changer de filtre, Start pour lancer le jeu sélectionné.
+- **Mode manette** : manette Xbox (ou toute manette vue comme une manette Xbox) : croix ou stick pour se déplacer, A pour jouer ou appuyer sur un bouton, B pour revenir ou fermer une fenêtre, LB/RB pour changer de filtre, Start pour lancer le jeu sélectionné. Haut (ou Y) depuis les jaquettes monte sur JOUER, Réglages, Lossless… ; encore Haut (ou le bouton Affichage) monte sur la barre du haut : Analyser mon PC, Ajouter, Mise à jour, Musique, Actualiser.
 - **Mises à jour automatiques** : quand une nouvelle version sort, un bouton **Mise à jour** apparaît en haut ; un clic et le launcher se met à jour et se rouvre.
 
 ## Installer
