@@ -1,4 +1,4 @@
-<img src="logo.png" width="96" alt="Logo Goza">
+﻿<img src="logo.png" width="96" alt="Logo Goza">
 
 # Goza Launcher
 
@@ -19,6 +19,8 @@ Goza Launcher regroupe tous les jeux de ton PC dans une seule bibliothèque, ave
 - **Profils de qualité** : Performance / Équilibré / Beauté en un clic. Règle Lossless (flux de mouvement 50 / 75 / 100 %) et, pour les jeux Switch 2 et Xbox, le niveau DLSS/FSR de « Réglages ». Les options graphiques des jeux PC se règlent toujours dans le jeu.
 - **Temps de jeu** : heures jouées et dernière partie sous chaque jaquette (« 12 h · hier »).
 - **Mode manette** : manette Xbox (ou toute manette vue comme une manette Xbox) : croix ou stick pour se déplacer, A pour jouer ou appuyer sur un bouton, B pour revenir ou fermer une fenêtre, LB/RB pour changer de filtre, Start pour lancer le jeu sélectionné. Haut (ou Y) depuis n'importe quelle jaquette monte sur JOUER, Réglages, Lossless… du jeu choisi ; encore Haut (ou le bouton Affichage) monte sur la barre du haut : Analyser mon PC, Ajouter, Mise à jour, Musique, Actualiser. Gauche / Droite parcourent toute la liste. Le bouton choisi est entouré de blanc. Si le launcher est resté derrière le Bureau, Steam ou Lossless, un appui sur la manette le ramène devant.
+- **Mode console** : le bouton ↗ en haut passe Goza en plein écran, par-dessus la barre des tâches, et le fait démarrer avec Windows : le PC s'allume directement sur tes jeux, comme une console (fond sombre et logo pendant le chargement). Le bouton ⏻ propose Veille, Redémarrer et Éteindre, à la manette aussi. Le bouton **Bureau** remet une fenêtre normale et retire Goza du démarrage.
+- **Mode Jeu** (case à cocher) : pendant la partie, Windows passe en « Haute performance » et le jeu reçoit une priorité haute (jamais les jeux avec anti-triche). Rien n'est fermé, et tout revient comme avant quand le jeu se ferme.
 - **Mises à jour automatiques** : quand une nouvelle version sort, un bouton **Mise à jour** apparaît en haut ; un clic et le launcher se met à jour et se rouvre.
 
 ## Installer
@@ -36,6 +38,12 @@ Rien à faire : au démarrage, Goza Launcher regarde s'il existe une nouvelle ve
 ## Nouveautés
 
 <!-- NOUVEAUTES: les versions s'ajoutent ici automatiquement (publier-mise-a-jour.ps1), la plus récente en haut. -->
+
+### 1.0.3 — 2026-12-05
+- Mode console : Goza en plein écran au démarrage du PC, comme une console (bouton Bureau pour revenir, menu Veille / Redémarrer / Éteindre)
+- Mode Jeu : Haute performance et priorité haute pendant la partie, rien n'est fermé
+- Fond sombre et logo au lancement, plus de bibliothèque vide
+- Titre de la barre du haut qui ne se coupe plus
 
 ### 1.0.2 — 2026-12-04
 - Temps de jeu : heures jouées et dernière partie sous chaque jaquette
