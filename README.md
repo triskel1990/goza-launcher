@@ -39,6 +39,11 @@ Rien à faire : au démarrage, Goza Launcher regarde s'il existe une nouvelle ve
 
 <!-- NOUVEAUTES: les versions s'ajoutent ici automatiquement (publier-mise-a-jour.ps1), la plus récente en haut. -->
 
+### 1.0.4 — 2026-12-05
+- Nouvelle case « Démarrer avec Windows » : Goza s'ouvre tout seul au démarrage du PC, séparée du Mode console
+- Le bouton « Mode console » affiche son nom et ne fait plus que le plein écran
+- Mise à jour possible depuis un dépôt GitHub privé (clé dans %AppData%\GameLauncher\github-token.txt)
+
 ### 1.0.3 — 2026-12-05
 - Mode console : Goza en plein écran au démarrage du PC, comme une console (bouton Bureau pour revenir, menu Veille / Redémarrer / Éteindre)
 - Mode Jeu : Haute performance et priorité haute pendant la partie, rien n'est fermé
